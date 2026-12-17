@@ -1,5 +1,16 @@
 # 甘肃攒劲阴阳
 
+**[下载 Windows 版](https://github.com/smartnolike/gansu-zanjin-yinyang/releases/download/v0.7.0/Gansu-Windows-x64.zip)　·　[下载 macOS 版](https://github.com/smartnolike/gansu-zanjin-yinyang/releases/download/v0.7.0/Gansu-macOS-universal.zip)**　·　[查看所有版本](https://github.com/smartnolike/gansu-zanjin-yinyang/releases)
+
+下载 ZIP 后先解压，无需编译或安装 Python。
+
+| 系统 | 打开方式 |
+| --- | --- |
+| Windows 10 / 11 x64 | 双击「甘肃攒劲阴阳.exe」 |
+| macOS 14 及以上，支持 Apple 芯片和 Intel | 把「甘肃攒劲阴阳.app」拖到「应用程序」后打开 |
+
+两个版本均未使用商业开发者证书签名。Mac 版未经 Apple 公证，首次打开可能被系统拦截。Windows 版尚未在 Windows 实机试跑。
+
 ![柳师](avatar.png)
 
 一个离线运行的 macOS / Windows 桌面宠物。柳师盘腿坐在桌面上，单击上炕拍脚，笑完再坐好。右键可以点播五条柳师语录和九条「红霞登场」，也可以挥手、掐指一算、静音、开启随机动作或退出。按住角色拖动可换位置。随机动作之间间隔两秒，避免连续重复。
